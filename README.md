@@ -1,11 +1,11 @@
 
 ## Hi, I'm Younès 👋
 
-- 🌱 I’m currently working with TypeScript, Vue, React and Solidity.
-- 🔭 I’m also developing my competences by working on two packages, a utility-first CSS framework, and a vue 3 component library.
-- 💬 Do not hesitate to let me know if you have any queries.
-- 📫 You can reach me on [Linkedin](https://www.linkedin.com/in/younes-manjal/) and [Twitter](https://twitter.com/younesmjl)
-- 💻 For fun I'm learning assembly and C
+- 🌱 I’m currently working with TypeScript, Vue, React, and NestJS.
+- 🔭 I’m also expanding my skill set by developing two packages: a utility-first CSS framework.
+- 💬 Feel free to reach out if you have any questions!
+- 📫 You can find me on [LinkedIn](https://www.linkedin.com/in/younes-manjal/) and [Twitter](https://twitter.com/younesmjl).
+- 💻 In my spare time, I enjoy learning Assembly and C.
 
 <div align="center">
   
