@@ -9,6 +9,5 @@
 
 <div align="center">
   
-[![Langages les plus utilisés](https://github-readme-stats.vercel.app/api/top-langs/?username=ymtech-labs&theme=vue-dark)](https://github.com/ymtech-labs)
-  
+[![Langages les plus utilisés](https://github-readme-stats.vercel.app/api/top-langs/?username=ymtech-labs&theme=vue-dark&exclude_repo=developpeur-ethereum-template)](https://github.com/ymtech-labs)
 </div>
